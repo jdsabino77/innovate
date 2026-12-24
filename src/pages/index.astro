@@ -12,14 +12,11 @@ import tickets from "../data/tickets.json";
 import schedule from "../data/schedule.json";
 import { isLandingMode } from "../lib/launch";
 import { eventConfig, siteDescription } from "../lib/event-config";
-import { venue, getFeaturedPhotos, getVenuePhoto } from "../lib/venue";
+import { getFeaturedPhotos } from "../lib/venue";
 
 const registerUrl = eventConfig.ticketing.checkoutUrl;
 const pricingLead = tickets.pricing.lead;
 const pricingNote = tickets.pricing.summary;
-const aboutImage = home.about.image
-  ? { src: home.about.image, alt: home.about.imageAlt }
-  : getVenuePhoto(venue.aboutFeatured);
 const featuredVenuePhotos = getFeaturedPhotos();
 const agendaPreview = schedule.sessions.slice(0, 4);
 const cta = isLandingMode ? home.cta : home.ctaFull;
@@ -29,7 +26,7 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
   <Hero />
 
   <Section class="about-section">
-    <div class="about-grid">
+    <div class="about-grid about-grid-copy">
       <div class="about-copy">
         <p class="eyebrow">{home.about.eyebrow}</p>
         <h2 class="about-title">{home.about.title}</h2>
@@ -58,13 +55,6 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
           )
         }
       </div>
-      {
-        aboutImage && (
-          <figure class="image-frame about-media">
-            <img src={aboutImage.src} alt={aboutImage.alt} loading="lazy" decoding="async" />
-          </figure>
-        )
-      }
     </div>
     {
       isLandingMode && registerUrl && (
@@ -84,15 +74,13 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
         class="coming-soon-section"
         variant="soft"
         eyebrow={home.comingSoon.eyebrow}
-        title={home.comingSoon.title}
-        intro={home.comingSoon.intro}
       >
         <div class="grid grid-3">
           {home.comingSoon.items.map((item) => (
-            <article class="card coming-soon-card">
+            <a class="card coming-soon-card" href={item.href}>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
-            </article>
+            </a>
           ))}
         </div>
         {
@@ -127,7 +115,7 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
                   <p class="agenda-time">{session.time}</p>
                   <div>
                     <h3>{session.title}</h3>
-                    <p>{session.detail}</p>
+                    {session.detail && <p>{session.detail}</p>}
                   </div>
                 </li>
               ))
@@ -141,6 +129,16 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
       </>
     )
   }
+
+  <Section
+    eyebrow={home.masterclass.eyebrow}
+    title={home.masterclass.title}
+  >
+    <div class="masterclass-copy">
+      <p>{home.masterclass.body}</p>
+      <Button href="/masterclass">{home.masterclass.cta}</Button>
+    </div>
+  </Section>
 
   <Section
     variant="soft"
@@ -184,6 +182,22 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
     }
   </Section>
 
+  <Section class="endorsement-section">
+    <div class="endorsement">
+      <p>{home.endorsement.text}</p>
+      <a href={home.endorsement.url} target="_blank" rel="noopener noreferrer">
+        <img
+          src={home.endorsement.logo}
+          alt={home.endorsement.logoAlt}
+          width="520"
+          height="155"
+          loading="lazy"
+          decoding="async"
+        />
+      </a>
+    </div>
+  </Section>
+
   {
     isLandingMode ? (
       <NewsletterSignup eyebrow={cta.eyebrow} title={cta.title} body={cta.body} />
@@ -207,6 +221,10 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
     grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
     gap: clamp(32px, 5vw, 64px);
     align-items: start;
+  }
+
+  .about-grid-copy {
+    grid-template-columns: 1fr;
   }
 
   .about-copy {
@@ -331,6 +349,20 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
     text-wrap: balance;
   }
 
+  .coming-soon-card {
+    display: block;
+    text-decoration: none;
+    transition:
+      transform 160ms ease,
+      box-shadow 160ms ease;
+  }
+
+  .coming-soon-card:hover,
+  .coming-soon-card:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card);
+  }
+
   .coming-soon-card h3 {
     margin: 0 0 10px;
     color: var(--color-navy);
@@ -341,6 +373,42 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
     margin: 0;
     color: var(--color-muted);
     line-height: 1.55;
+  }
+
+  .masterclass-copy {
+    display: grid;
+    gap: 24px;
+    max-width: 52rem;
+  }
+
+  .masterclass-copy p {
+    margin: 0;
+    color: var(--color-muted);
+    line-height: 1.6;
+  }
+
+  .endorsement {
+    display: grid;
+    justify-items: center;
+    gap: 22px;
+    padding: 36px 28px;
+    border-radius: var(--radius-lg);
+    background: var(--color-navy);
+    text-align: center;
+  }
+
+  .endorsement p {
+    margin: 0;
+    max-width: 36rem;
+    color: #fff;
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+
+  .endorsement img {
+    width: min(100%, 520px);
+    height: auto;
   }
 
   .venue-split {

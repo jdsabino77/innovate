@@ -2,7 +2,7 @@
 interface Props {
   name: string;
   credentials?: string;
-  role: string;
+  role?: string;
   bio: string;
   talkTitle?: string;
   talkDescription?: string;
@@ -26,7 +26,7 @@ const bioParagraphs = bio
   <div class="speaker-body">
     <h3>{name}</h3>
     {credentials && <p class="speaker-credentials">{credentials}</p>}
-    <p class="speaker-role">{role}</p>
+    {role && <p class="speaker-role">{role}</p>}
     <div class="speaker-bio">
       {bioParagraphs.map((paragraph) => <p>{paragraph}</p>)}
     </div>

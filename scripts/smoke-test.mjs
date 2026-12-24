@@ -9,6 +9,7 @@ const requiredPages = [
   "speakers/index.html",
   "sponsors/index.html",
   "venue/index.html",
+  "masterclass/index.html",
   "register/index.html",
   "hotel-information/index.html",
   "contact/index.html",
@@ -29,16 +30,24 @@ const requiredPublicFiles = [
   "images/speakers/michael-roskies.jpg",
   "images/speakers/jamil-ahmad.jpg",
   "images/speakers/michelle-khan.jpg",
+  "images/speakers/john-leonardo.jpg",
+  "images/speakers/derek-ford.jpg",
+  "images/speakers/kristin-leitch.jpg",
+  "images/speakers/jack-kolenda.jpg",
   "images/sponsors/yasa-laser.svg",
   "images/sponsors/cynosure.svg",
+  "images/sponsors/hugel.jpg",
   "images/sponsors/sciton.svg",
   "images/sponsors/co2-lift.png",
   "images/sponsors/alastin.svg",
+  "images/sponsors/beautifi.svg",
+  "images/sponsors/inmode.png",
   "images/sponsors/allergan.svg",
   "images/sponsors/skinbetter-science.png",
   "images/sponsors/skinceuticals.png",
   "images/sponsors/tap-by-yasa.png",
   "images/sponsors/ifinance.svg",
+  "images/endorsements/csaps.png",
   "images/home/about-innovate.png",
   "video/hero.mp4",
   "video/hero-poster.webp",
@@ -95,21 +104,31 @@ for (const file of requiredPublicFiles) {
 
 await assertContains("robots.txt", `Sitemap: ${siteUrl}/sitemap.xml`);
 await assertContains("sitemap.xml", `${siteUrl}/`);
+await assertContains("sitemap.xml", `${siteUrl}/schedule`);
 await assertContains("sitemap.xml", `${siteUrl}/speakers`);
 await assertContains("sitemap.xml", `${siteUrl}/sponsors`);
+await assertContains("sitemap.xml", `${siteUrl}/masterclass`);
 await assertNotContains("sitemap.xml", `${siteUrl}/register`);
 await assertContains("sitemap.xml", `${siteUrl}/venue`);
 await assertNotContains("sitemap.xml", `${siteUrl}/hotel-information`);
 await assertNotContains("sitemap.xml", `${siteUrl}/contact`);
 await assertContains("index.html", "Innovate");
-await assertContains("index.html", "More details coming soon");
+await assertContains("index.html", "Program details");
+await assertContains("index.html", "Here’s a first look at the draft agenda for INNOVATE 2027");
+await assertContains("index.html", "Get ready for a dynamic day of bold ideas");
+await assertContains("index.html", "Connect with leading industry partners");
+await assertContains("index.html", "Sciton STAX");
+await assertContains("index.html", "View the masterclass");
+await assertContains("index.html", "We are proud to be endorsed by the Canadian Society for Aesthetic Plastic Surgery");
+await assertContains("index.html", "images/endorsements/csaps.png");
 await assertContains("index.html", "hero-poster.webp");
 await assertContains("index.html", "Exploring the Breakthroughs, Technologies, and Techniques");
 await assertContains("index.html", "thought-provoking debate");
 await assertContains("index.html", "Founded by leaders");
 await assertContains("index.html", "Focused on innovation");
 await assertContains("index.html", "shared passion for scientific discovery");
-await assertContains("index.html", "nadine-with-dr-yazdani.jpg");
+await assertNotContains("index.html", "nadine-with-dr-yazdani.jpg");
+await assertNotContains("index.html", "More details coming soon");
 await assertContains("index.html", "Stay in touch");
 await assertContains("index.html", "The conference will:");
 await assertContains("index.html", "Register now");
@@ -140,8 +159,11 @@ await assertNotContains("index.html", "View sponsors");
 await assertNotContains("index.html", "Presented by YASA Laser, Innovate is a conference");
 await assertContains("index.html", 'href="/speakers"');
 await assertContains("index.html", 'href="/sponsors"');
+await assertContains("index.html", 'href="/schedule"');
+await assertContains("index.html", 'href="/masterclass"');
 await assertContains("index.html", ">Venue</a>");
-await assertNotContains("index.html", 'href="/schedule"');
+await assertContains("index.html", ">Schedule</a>");
+await assertContains("index.html", ">Masterclass</a>");
 await assertNotContains("index.html", 'href="/register"');
 await assertNotContains("index.html", 'href="/contact"');
 await assertContains("index.html", 'href="/venue#getting-there"');
@@ -151,7 +173,6 @@ await assertNotContains("index.html", 'href="/hotel-information"');
 await assertNotContains("index.html", "Explore the venue");
 await assertNotContains("index.html", "Contact the team");
 await assertNotContains("index.html", ">Registration<");
-await assertNotContains("sitemap.xml", `${siteUrl}/schedule`);
 await assertNotContains("register/index.html", "Registration opens soon");
 await assertContains("register/index.html", "Register now");
 await assertContains("register/index.html", ">Register Early &amp; Save 20%!</strong>");
@@ -168,6 +189,10 @@ await assertContains("speakers/index.html", "Ario Khoshbin");
 await assertContains("speakers/index.html", "Dr. Michael Roskies");
 await assertContains("speakers/index.html", "Dr. Jamil Ahmad");
 await assertContains("speakers/index.html", "Dr. Michelle Khan");
+await assertContains("speakers/index.html", "Dr. John Leonardo");
+await assertContains("speakers/index.html", "Dr. Derek Ford");
+await assertContains("speakers/index.html", "Kristin Leitch");
+await assertContains("speakers/index.html", "Dr. Jack Kolenda");
 await assertContains("speakers/index.html", "physicians, nurses, and industry leaders");
 await assertContains("speakers/index.html", "Plastic Surgeon | Co-Founder, INNOVATE Conference");
 await assertContains(
@@ -186,7 +211,14 @@ await assertContains("speakers/index.html", "Yorkville Plastic Surgery Center");
 await assertContains("speakers/index.html", "True Plastic Surgery");
 await assertContains("speakers/index.html", "Trillium Health Partners");
 await assertContains("speakers/index.html", "Moorfields Eye Hospital");
+await assertContains("speakers/index.html", "Loran Scholar");
 await assertContains("speakers/index.html", "Ophthalmologist | Oculoplastic Surgeon");
+await assertContains("speakers/index.html", "P-GIRTH");
+await assertContains("speakers/index.html", "Yorkville district of Toronto");
+await assertContains("speakers/index.html", "HeLa Medical Aesthetics");
+await assertContains("speakers/index.html", "Combining Energy-Based Treatments for Skin Rejuvenation");
+await assertContains("speakers/index.html", "Inside Out, Outside In: Injectable &amp; Topical Innovations for Skin Quality and K-Glow");
+await assertNotContains("speakers/index.html", "An artist by nature");
 await assertContains("speakers/index.html", "President of The Aesthetic Society");
 await assertContains("speakers/index.html", "individualized care");
 await assertNotContains("speakers/index.html", "first Canadian surgeon");
@@ -210,6 +242,10 @@ await assertOrder("speakers/index.html", [
   "Dr. Michael Roskies",
   "Dr. Jamil Ahmad",
   "Dr. Michelle Khan",
+  "Dr. John Leonardo",
+  "Dr. Derek Ford",
+  "Kristin Leitch",
+  "Dr. Jack Kolenda",
 ]);
 await assertContains("sponsors/index.html", "Hosted by");
 await assertNotContains("sponsors/index.html", "Presented by");
@@ -217,18 +253,29 @@ await assertNotContains("sponsors/index.html", "Confirmed partner");
 await assertContains("sponsors/index.html", "Platinum Sponsors");
 await assertContains("sponsors/index.html", "Gold Sponsors");
 await assertContains("sponsors/index.html", "YASA LASER");
+await assertContains("sponsors/index.html", "Hugel");
 await assertContains("sponsors/index.html", "Sciton");
+await assertContains("sponsors/index.html", "Alastin");
+await assertContains("sponsors/index.html", "Beautifi");
+await assertContains("sponsors/index.html", "InMode");
 await assertContains("sponsors/index.html", "CO2 Lift");
 await assertContains("sponsors/index.html", "Hydrinity");
 await assertContains("sponsors/index.html", "T.A.P by YASA Laser");
 await assertContains("sponsors/index.html", "iFinance");
-await assertNotContains("sponsors/index.html", "Alastin");
 await assertContains("sponsors/index.html", "Skinbetter Science");
 await assertContains("sponsors/index.html", "SkinCeuticals");
 await assertContains("sponsors/index.html", "skinbetter-science.png");
 await assertContains("sponsors/index.html", "skinceuticals.png");
 await assertContains("sponsors/index.html", "https://scitonlasers.ca/");
 await assertContains("sponsors/index.html", "https://www.cynosurecanada.com/");
+await assertContains("sponsors/index.html", "https://www.hugel-aesthetics.ca/");
+await assertContains("sponsors/index.html", "https://alastin.ca/");
+await assertContains("sponsors/index.html", "https://www.beautifi.com/");
+await assertContains("sponsors/index.html", "https://www.inmodemd.com/");
+await assertContains("sponsors/index.html", "hugel.jpg");
+await assertContains("sponsors/index.html", "alastin.svg");
+await assertContains("sponsors/index.html", "beautifi.svg");
+await assertContains("sponsors/index.html", "inmode.png");
 await assertContains("sponsors/index.html", "https://www.skinbetter.ca/");
 await assertContains("sponsors/index.html", "https://www.skinceuticals.ca/");
 await assertContains("sponsors/index.html", "https://hydrinitycanada.com/");
@@ -247,13 +294,17 @@ await assertContains(
 await assertOrder("sponsors/index.html", [
   "Platinum Sponsors",
   "Cynosure",
+  "Hugel",
   "Sciton",
   "Skinbetter Science",
   "SkinCeuticals",
   "Gold Sponsors",
+  "Alastin",
+  "Beautifi",
   "CO2 Lift",
   "Hydrinity",
   "iFinance",
+  "InMode",
   "T.A.P by YASA Laser",
 ]);
 await assertContains("sponsors/index.html", "events@yasalaser.com");
@@ -261,7 +312,21 @@ await assertContains("contact/index.html", "events@yasalaser.com");
 await assertContains("hotel-information/index.html", "Hotel information");
 await assertContains("hotel-information/index.html", "Suggested hotels");
 await assertNotContains("hotel-information/index.html", "Room blocks");
-await assertContains("schedule/index.html", "Cocktail hour");
+await assertContains("schedule/index.html", "Draft agenda for INNOVATE 2027");
+await assertContains("schedule/index.html", "Here’s a first look at the draft agenda for INNOVATE 2027");
+await assertContains("schedule/index.html", "Cocktails and networking");
+await assertContains("schedule/index.html", "Dr. Drew Taylor");
+await assertContains("schedule/index.html", "Lexy Sabino, RN");
+await assertContains("schedule/index.html", "EBD = energy-based devices");
+await assertNotContains("schedule/index.html", "Cocktail hour");
+await assertNotContains("schedule/index.html", "Opening remarks");
+await assertContains("masterclass/index.html", "Sciton STAX");
+await assertContains("masterclass/index.html", "Friday, February 26");
+await assertContains("masterclass/index.html", "10 am to 4 pm");
+await assertContains("masterclass/index.html", "mailto:nathan.fuller@sciton.com");
+await assertContains("masterclass/index.html", "Registration is arranged directly through your Sciton representative");
+await assertContains("masterclass/index.html", ">Schedule</a>");
+await assertContains("masterclass/index.html", ">Masterclass</a>");
 await assertContains("venue/index.html", "7:30 AM");
 await assertContains("venue/index.html", "Impark Lot #526");
 await assertContains("venue/index.html", "$10 per hour");

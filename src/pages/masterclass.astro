@@ -1,0 +1,58 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+import Section from "../components/Section.astro";
+import Button from "../components/Button.astro";
+import { eventConfig } from "../lib/event-config";
+
+const contactEmail = "nathan.fuller@sciton.com";
+---
+
+<BaseLayout
+  title="Masterclass"
+  description={`Sciton STAX Masterclass at ${eventConfig.venue} on Friday, February 26, 2027, led by Dr. Arjang Yazdani and Nadine Sabino, RN.`}
+  canonicalPath="/masterclass"
+>
+  <PageHero
+    eyebrow="Masterclass"
+    title="Sciton STAX™ Masterclass"
+    intro="Kick off your INNOVATE 2027 experience with a pre-conference Masterclass sponsored by Sciton, taking place at The Quay in Toronto on Friday, February 26, from 10 am to 4 pm."
+  />
+  <Section>
+    <div class="content">
+      <p>
+        Led by Dr. Arjang Yazdani and Nadine Sabino, RN, this immersive educational experience will
+        explore the art and science of combining energy-based treatments.
+      </p>
+      <p>
+        Discover the principles behind Sciton’s STAX™ treatments and how strategically layering
+        complementary technologies can address multiple skin concerns in a single session. Explore
+        patient selection, treatment sequencing, customized protocols and practical clinical insights
+        designed to help you get more from your technology and elevate patient outcomes.
+      </p>
+      <p>
+        Registration is arranged directly through your Sciton representative. For more information or
+        to reserve your spot, contact Nathan Fuller at{" "}
+        <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+      </p>
+      <div class="masterclass-actions">
+        <Button href={`mailto:${contactEmail}?subject=${encodeURIComponent("INNOVATE 2027 Sciton STAX Masterclass")}`}>
+          Email {contactEmail}
+        </Button>
+      </div>
+    </div>
+  </Section>
+</BaseLayout>
+
+<style>
+  .masterclass-actions {
+    margin-top: 8px;
+  }
+
+  .content a {
+    color: var(--color-navy);
+    font-weight: 700;
+    text-decoration-color: rgb(201 169 98 / 70%);
+    text-underline-offset: 3px;
+  }
+</style>

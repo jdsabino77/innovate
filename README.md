@@ -11,8 +11,9 @@ Deploy flow: [`docs/deploy.md`](docs/deploy.md).
 
 - `/` — landing page
 - `/schedule` — draft program
-- `/speakers` — faculty placeholders
+- `/speakers` — faculty
 - `/sponsors` — sponsorship tiers
+- `/masterclass` — Sciton STAX pre-conference masterclass
 - `/venue` — venue details
 - `/register` — conference pass sales (early bird C$99 through January 1, 2027, then C$125; Eventbrite checkout when configured)
 - `/contact` — conference inquiries
