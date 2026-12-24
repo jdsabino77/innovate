@@ -118,7 +118,7 @@ await assertContains("index.html", "Here’s a first look at the draft agenda fo
 await assertContains("index.html", "Get ready for a dynamic day of bold ideas");
 await assertContains("index.html", "Connect with leading industry partners");
 await assertContains("index.html", "Sciton STAX");
-await assertContains("index.html", "View the masterclass");
+await assertContains("index.html", "View the Masterclass");
 await assertContains("index.html", "We are proud to be endorsed by the Canadian Society for Aesthetic Plastic Surgery");
 await assertContains("index.html", "images/endorsements/csaps.png");
 await assertContains("index.html", "hero-poster.webp");
@@ -315,9 +315,19 @@ await assertNotContains("hotel-information/index.html", "Room blocks");
 await assertContains("schedule/index.html", "Draft agenda for INNOVATE 2027");
 await assertContains("schedule/index.html", "Here’s a first look at the draft agenda for INNOVATE 2027");
 await assertContains("schedule/index.html", "Cocktails and networking");
+await assertOrder("schedule/index.html", [
+  "Cocktails and networking",
+  "Session times and faculty are subject to change",
+]);
 await assertContains("schedule/index.html", "Dr. Drew Taylor");
 await assertContains("schedule/index.html", "Lexy Sabino, RN");
 await assertContains("schedule/index.html", "EBD = energy-based devices");
+await assertContains("schedule/index.html", 'href="/speakers#michael-roskies"');
+await assertContains("schedule/index.html", 'href="/speakers#nadine-sabino"');
+await assertContains("schedule/index.html", 'href="/speakers#jack-kolenda"');
+await assertContains("speakers/index.html", 'id="michael-roskies"');
+await assertContains("speakers/index.html", 'id="nadine-sabino"');
+await assertContains("speakers/index.html", 'id="jack-kolenda"');
 await assertNotContains("schedule/index.html", "Cocktail hour");
 await assertNotContains("schedule/index.html", "Opening remarks");
 await assertContains("masterclass/index.html", "Sciton STAX");

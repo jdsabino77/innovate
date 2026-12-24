@@ -185,12 +185,12 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
   <Section class="endorsement-section">
     <div class="endorsement">
       <p>{home.endorsement.text}</p>
-      <a href={home.endorsement.url} target="_blank" rel="noopener noreferrer">
+      <a class="endorsement-logo" href={home.endorsement.url} target="_blank" rel="noopener noreferrer">
         <img
           src={home.endorsement.logo}
           alt={home.endorsement.logoAlt}
-          width="520"
-          height="155"
+          width="640"
+          height="191"
           loading="lazy"
           decoding="async"
         />
@@ -391,24 +391,29 @@ const cta = isLandingMode ? home.cta : home.ctaFull;
     display: grid;
     justify-items: center;
     gap: 22px;
-    padding: 36px 28px;
-    border-radius: var(--radius-lg);
-    background: var(--color-navy);
     text-align: center;
   }
 
   .endorsement p {
     margin: 0;
-    max-width: 36rem;
-    color: #fff;
+    max-width: 40rem;
+    color: var(--color-navy);
     font-size: 1.12rem;
     font-weight: 700;
     line-height: 1.45;
   }
 
+  .endorsement-logo {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
   .endorsement img {
-    width: min(100%, 520px);
+    display: block;
+    width: min(100%, 640px);
     height: auto;
+    margin-inline: auto;
   }
 
   .venue-split {

@@ -12,36 +12,42 @@
     {
       "time": "8:00–8:15 AM",
       "title": "Dr. Mike Roskies",
+      "speakerId": "michael-roskies",
       "category": "Surgery",
       "detail": "When non-surgical treatment isn’t enough"
     },
     {
       "time": "8:15–8:30 AM",
       "title": "Dr. Derek Ford",
+      "speakerId": "derek-ford",
       "category": "Surgery",
       "detail": "Newest facelift techniques"
     },
     {
       "time": "8:30–8:45 AM",
       "title": "Dr. Michelle Khan",
+      "speakerId": "michelle-khan",
       "category": "EBD",
       "detail": "Latest non-surgical techniques for eyelid rejuvenation"
     },
     {
       "time": "8:45–9:00 AM",
       "title": "Dr. Jamil Ahmad",
+      "speakerId": "jamil-ahmad",
       "category": "EBD",
       "detail": "The latest in non-surgical technologies"
     },
     {
       "time": "9:00–9:30 AM",
       "title": "Kristin Leitch",
+      "speakerId": "kristin-leitch",
       "category": "EBD",
       "detail": "Combining Energy-Based Treatments for Skin Rejuvenation"
     },
     {
       "time": "9:30–9:45 AM",
       "title": "Nadine Sabino, RN",
+      "speakerId": "nadine-sabino",
       "category": "EBD",
       "detail": "True regeneration and how to get natural results"
     },
@@ -64,6 +70,7 @@
     {
       "time": "11:00–11:30 AM",
       "title": "Mr. Ario Khoshbin",
+      "speakerId": "ario-khoshbin",
       "category": "Regenerative",
       "detail": "Beyond filler… what’s next?"
     },
@@ -80,6 +87,7 @@
     {
       "time": "1:00–1:15 PM",
       "title": "Dr. Arjang Yazdani",
+      "speakerId": "arjang-yazdani",
       "category": "TBC",
       "detail": "TBC"
     },
@@ -92,6 +100,7 @@
     {
       "time": "1:45–2:15 PM",
       "title": "Dr. Jack Kolenda",
+      "speakerId": "jack-kolenda",
       "category": "Injectables",
       "detail": "Injectable & Topical Innovations for Skin Quality and K-Glow"
     },
@@ -104,12 +113,14 @@
     {
       "time": "2:45–3:15 PM",
       "title": "Dr. John Leonardo",
+      "speakerId": "john-leonardo",
       "category": "Injectables / business",
       "detail": "Getting the most out of your aesthetic practice"
     },
     {
       "time": "3:15–3:45 PM",
       "title": "Kimsy Kay, RPN",
+      "speakerId": "kimsy-kay",
       "category": "Business",
       "detail": "Beyond the treatment — clinical preparedness in modern aesthetic medicine"
     },

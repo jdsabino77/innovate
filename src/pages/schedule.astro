@@ -17,7 +17,6 @@ import { eventConfig } from "../lib/event-config";
     intro={schedule.intro}
   />
   <Section>
-    <p class="note">{schedule.note}</p>
     <ol class="timeline">
       {
         schedule.sessions.map((session) => (
@@ -25,26 +24,33 @@ import { eventConfig } from "../lib/event-config";
             <p class="timeline-time">{session.time}</p>
             <div>
               {session.category && <p class="timeline-category">{session.category}</p>}
-              <h3>{session.title}</h3>
+              <h3>
+                {session.speakerId ? (
+                  <a href={`/speakers#${session.speakerId}`}>{session.title}</a>
+                ) : (
+                  session.title
+                )}
+              </h3>
               {session.detail && <p>{session.detail}</p>}
             </div>
           </li>
         ))
       }
     </ol>
+    <p class="note">{schedule.note}</p>
   </Section>
 </BaseLayout>
 
 <style>
   .note {
-    margin: 0;
+    margin: 24px 0 0;
     color: var(--color-muted);
   }
 
   .timeline {
     display: grid;
     gap: 14px;
-    margin: 24px 0 0;
+    margin: 0;
     padding: 0;
     list-style: none;
   }
@@ -78,6 +84,17 @@ import { eventConfig } from "../lib/event-config";
     margin: 0 0 8px;
     color: var(--color-navy);
     font-size: 1.15rem;
+  }
+
+  .timeline-item h3 a {
+    color: inherit;
+    text-decoration-color: rgb(201 169 98 / 70%);
+    text-underline-offset: 3px;
+  }
+
+  .timeline-item h3 a:hover,
+  .timeline-item h3 a:focus-visible {
+    color: var(--color-brand);
   }
 
   .timeline-item p:last-child {

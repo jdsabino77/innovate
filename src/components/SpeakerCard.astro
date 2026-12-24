@@ -1,5 +1,6 @@
 ---
 interface Props {
+  id?: string;
   name: string;
   credentials?: string;
   role?: string;
@@ -11,7 +12,7 @@ interface Props {
   sourceUrl?: string;
 }
 
-const { name, credentials, role, bio, talkTitle, talkDescription, photo, photoAlt, sourceUrl } =
+const { id, name, credentials, role, bio, talkTitle, talkDescription, photo, photoAlt, sourceUrl } =
   Astro.props;
 const bioParagraphs = bio
   .split(/\n\s*\n/)
@@ -19,7 +20,7 @@ const bioParagraphs = bio
   .filter(Boolean);
 ---
 
-<article class="card speaker-card">
+<article class="card speaker-card" id={id}>
   <div class="speaker-photo-frame">
     <img src={photo} alt={photoAlt} loading="lazy" decoding="async" width="800" height="1000" />
   </div>
@@ -58,6 +59,7 @@ const bioParagraphs = bio
     margin-inline: auto;
     padding: 0;
     overflow: hidden;
+    scroll-margin-top: 96px;
   }
 
   .speaker-photo-frame {
