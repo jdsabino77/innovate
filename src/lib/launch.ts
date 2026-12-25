@@ -6,13 +6,16 @@ const fullMainNavItems = [
   { href: "/schedule", label: "Schedule" },
   { href: "/speakers", label: "Speakers" },
   { href: "/sponsors", label: "Sponsors" },
+  { href: "/masterclass", label: "Masterclass" },
   { href: "/venue", label: "Venue" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
 const landingMainNavItems = [
+  { href: "/schedule", label: "Schedule" },
   { href: "/speakers", label: "Speakers" },
   { href: "/sponsors", label: "Sponsors" },
+  { href: "/masterclass", label: "Masterclass" },
   { href: "/venue", label: "Venue" },
 ] as const;
 
@@ -29,14 +32,17 @@ const fullFooterLinks = [
   { href: "/schedule", label: "Schedule" },
   { href: "/speakers", label: "Speakers" },
   { href: "/sponsors", label: "Sponsors" },
+  { href: "/masterclass", label: "Masterclass" },
   { href: "/register", label: "Register" },
   { href: "/venue", label: "Venue" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
 const landingFooterLinks = [
+  { href: "/schedule", label: "Schedule" },
   { href: "/speakers", label: "Speakers" },
   { href: "/sponsors", label: "Sponsors" },
+  { href: "/masterclass", label: "Masterclass" },
   { href: "/venue", label: "Venue" },
 ] as const;
 
@@ -45,12 +51,13 @@ export const resourcesNavItems = isLandingMode ? landingResourcesNavItems : full
 export const footerLinks = isLandingMode ? landingFooterLinks : fullFooterLinks;
 
 export const publishedSitemapPaths = isLandingMode
-  ? ["/", "/speakers", "/sponsors", "/venue"]
+  ? ["/", "/schedule", "/speakers", "/sponsors", "/masterclass", "/venue"]
   : [
       "/",
       "/schedule",
       "/speakers",
       "/sponsors",
+      "/masterclass",
       "/venue",
       "/register",
       "/hotel-information",

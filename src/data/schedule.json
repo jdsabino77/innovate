@@ -1,36 +1,142 @@
 {
-  "status": "draft",
-  "note": "Session times and faculty are subject to change. A finalized schedule will be published before registration closes.",
+  "status": "tentative",
+  "eyebrow": "Schedule",
+  "title": "Draft agenda for INNOVATE 2027",
+  "intro": "Here’s a first look at the draft agenda for INNOVATE 2027, featuring leading experts, emerging technologies and thought-provoking discussions shaping the future of medical aesthetics. Explore what’s in store and register today to be part of what’s next!",
+  "note": "Session times and faculty are subject to change. EBD = energy-based devices. TBC = to be confirmed. All times are Eastern.",
   "sessions": [
     {
-      "time": "7:30 AM",
-      "title": "Registration & light breakfast",
-      "detail": "Doors open at The Quay — Gala room. Check-in and light breakfast until 8:30 AM."
+      "time": "7:30–8:00 AM",
+      "title": "Breakfast and registration"
     },
     {
-      "time": "8:30 AM",
-      "title": "Opening remarks",
-      "detail": "Welcome from YASA LASER and conference chairs. Program runs until 4:00 PM."
+      "time": "8:00–8:15 AM",
+      "title": "Dr. Mike Roskies",
+      "speakerId": "michael-roskies",
+      "category": "Surgery",
+      "detail": "When non-surgical treatment isn’t enough"
     },
     {
-      "time": "10:00 AM",
-      "title": "Morning clinical sessions",
-      "detail": "Injectables, assessment frameworks, and treatment planning."
+      "time": "8:15–8:30 AM",
+      "title": "Dr. Derek Ford",
+      "speakerId": "derek-ford",
+      "category": "Surgery",
+      "detail": "Newest facelift techniques"
     },
     {
-      "time": "12:30 PM",
-      "title": "Lunch & sponsor showcase",
-      "detail": "Networking with faculty, sponsors, and attendees."
+      "time": "8:30–8:45 AM",
+      "title": "Dr. Michelle Khan",
+      "speakerId": "michelle-khan",
+      "category": "EBD",
+      "detail": "Latest non-surgical techniques for eyelid rejuvenation"
     },
     {
-      "time": "1:45 PM",
-      "title": "Afternoon workshops",
-      "detail": "Device-based treatments, complications management, and team workflows."
+      "time": "8:45–9:00 AM",
+      "title": "Dr. Jamil Ahmad",
+      "speakerId": "jamil-ahmad",
+      "category": "EBD",
+      "detail": "The latest in non-surgical technologies"
     },
     {
-      "time": "4:00 PM",
-      "title": "Cocktail hour",
-      "detail": "Networking reception until 5:00 PM."
+      "time": "9:00–9:30 AM",
+      "title": "Kristin Leitch",
+      "speakerId": "kristin-leitch",
+      "category": "EBD",
+      "detail": "Combining Energy-Based Treatments for Skin Rejuvenation"
+    },
+    {
+      "time": "9:30–9:45 AM",
+      "title": "Nadine Sabino, RN",
+      "speakerId": "nadine-sabino",
+      "category": "EBD",
+      "detail": "True regeneration and how to get natural results"
+    },
+    {
+      "time": "9:45–10:15 AM",
+      "title": "TBC",
+      "category": "EBD",
+      "detail": "TBC"
+    },
+    {
+      "time": "10:15–10:30 AM",
+      "title": "Morning break"
+    },
+    {
+      "time": "10:30–11:00 AM",
+      "title": "Dr. Drew Taylor",
+      "category": "Regenerative",
+      "detail": "An overview of regenerative aesthetics"
+    },
+    {
+      "time": "11:00–11:30 AM",
+      "title": "Mr. Ario Khoshbin",
+      "speakerId": "ario-khoshbin",
+      "category": "Regenerative",
+      "detail": "Beyond filler… what’s next?"
+    },
+    {
+      "time": "11:30 AM–noon",
+      "title": "TBC",
+      "category": "Skin care",
+      "detail": "Latest advances in skin care"
+    },
+    {
+      "time": "12:00–1:00 PM",
+      "title": "Lunch"
+    },
+    {
+      "time": "1:00–1:15 PM",
+      "title": "Dr. Arjang Yazdani",
+      "speakerId": "arjang-yazdani",
+      "category": "TBC",
+      "detail": "TBC"
+    },
+    {
+      "time": "1:15–1:45 PM",
+      "title": "TBC",
+      "category": "Injectables",
+      "detail": "TBC"
+    },
+    {
+      "time": "1:45–2:15 PM",
+      "title": "Dr. Jack Kolenda",
+      "speakerId": "jack-kolenda",
+      "category": "Injectables",
+      "detail": "Injectable & Topical Innovations for Skin Quality and K-Glow"
+    },
+    {
+      "time": "2:15–2:45 PM",
+      "title": "TBC",
+      "category": "Injectables",
+      "detail": "TBC"
+    },
+    {
+      "time": "2:45–3:15 PM",
+      "title": "Dr. John Leonardo",
+      "speakerId": "john-leonardo",
+      "category": "Injectables / business",
+      "detail": "Getting the most out of your aesthetic practice"
+    },
+    {
+      "time": "3:15–3:45 PM",
+      "title": "Kimsy Kay, RPN",
+      "speakerId": "kimsy-kay",
+      "category": "Business",
+      "detail": "Beyond the treatment — clinical preparedness in modern aesthetic medicine"
+    },
+    {
+      "time": "3:45–3:55 PM",
+      "title": "Lexy Sabino, RN",
+      "category": "Business",
+      "detail": "The TAP app"
+    },
+    {
+      "time": "3:55–4:00 PM",
+      "title": "Closing remarks"
+    },
+    {
+      "time": "4:00–6:00 PM",
+      "title": "Cocktails and networking"
     }
   ]
 }

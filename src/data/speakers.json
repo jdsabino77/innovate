@@ -91,12 +91,61 @@
       "name": "Dr. Michelle Khan",
       "credentials": "University of Toronto | Trillium Health Partners",
       "role": "Ophthalmologist | Oculoplastic Surgeon",
-      "bio": "Dr. Michelle Khan is an ophthalmologist specializing in oculoplastic surgery and advanced facial aesthetics.\n\nShe completed her ophthalmology residency training at the University of Toronto before pursuing fellowship training in oculoplastics and adnexal surgery at Moorfields Eye Hospital in London. She subsequently completed a second fellowship in aesthetic oculoplastic surgery on Harley Street, under the mentorship of Mr. Daniel Ezra.\n\nDr. Khan has extensive experience in oculoplastic and aesthetic surgery, having practised in both Toronto and London, United Kingdom. An artist by nature, she has a particular interest in the aesthetic aspects of oculoplastic surgery. Her areas of expertise include upper and lower eyelid blepharoplasty, ptosis repair, and lower eyelid repositioning.\n\nThroughout her career, Dr. Khan has received numerous honours and distinctions, including the Loran Scholarship and the Award of Excellence in Ophthalmology to the top graduate at Queen's University School of Medicine. She has also been recognized for her surgical skills and contributions to medical research. In recognition of her service to the medical profession, she was appointed a Senior Fellow at Massey College, the distinguished postgraduate academic community at the University of Toronto.\n\nBeyond her clinical practice, Dr. Khan is deeply committed to humanitarian medicine and has been actively involved in international medical outreach, providing ophthalmic care to underserved communities in conflict-affected regions of the world.\n\nDr. Khan currently practices in both Toronto, Canada, and London, England, on Harley Street. She is affiliated with the University of Toronto and Trillium Health Partners.",
+      "bio": "Dr. Michelle Khan is an ophthalmologist specializing in oculoplastic surgery and advanced facial aesthetics. She completed her ophthalmology residency at the University of Toronto, followed by fellowships in oculoplastics and adnexal surgery at Moorfields Eye Hospital and in aesthetic oculoplastic surgery with Mr. Daniel Ezra on Harley Street.\n\nDr. Khan practises in Toronto and London, UK, with a focus on upper and lower eyelid blepharoplasty, ptosis repair, and lower eyelid repositioning. She is affiliated with the University of Toronto and Trillium Health Partners.\n\nA Loran Scholar and Senior Fellow at Massey College, Dr. Khan has also provided ophthalmic care to underserved communities in conflict-affected regions through international medical outreach.",
       "photo": "/images/speakers/michelle-khan.jpg",
       "photoAlt": "Dr. Michelle Khan",
       "photoSource": "Speaker submission",
       "group": "faculty",
       "order": 7,
+      "featured": true
+    },
+    {
+      "id": "john-leonardo",
+      "name": "Dr. John Leonardo",
+      "bio": "Dr. Leonardo is an award-winning physician, educator, and leader in sexual health and aesthetic medicine. A pioneer in the field, he has developed innovative protocols in penile neurotoxins and dermal filler augmentation since 2019 and is the creator of the Canadian-registered trademarks P-GIRTH® and GROTOX® (Penile Botulinum Toxin).\n\nHe is a contributing author to Calcium Hydroxylapatite Soft Tissue Fillers Expert Treatment Techniques (Volumes 1 & 2), Dr. Leonardo has been named Aesthetic Medicine Specialist of the Year by the Corporate LiveWire Canada Prestige Awards for six consecutive years (2021-2026).\n\nDr. Leonardo serves as a Faculty Member with UMA Academy and the Canadian Board of Aesthetic Medicine (CBAM) and is a trainer for Merz Aesthetics Canada, the Cellular Medicine Association, and Aptos/Nuvior. He is also a CO2Lift Luminary, Consultant and Speaker for Salient Medical/Yvoire, and a member of the Hair Science Medical Advisory Board.",
+      "photo": "/images/speakers/john-leonardo.jpg",
+      "photoAlt": "Dr. John Leonardo",
+      "photoSource": "Speaker submission",
+      "group": "faculty",
+      "order": 8,
+      "featured": true
+    },
+    {
+      "id": "derek-ford",
+      "name": "Dr. Derek Ford",
+      "bio": "Dr Derek Ford has been in private practice in the Yorkville district of Toronto since 2004. He is certified by the Royal College of Physicians and Surgeons of Canada in Plastic Surgery and is a faculty member in the Division of Plastic, Reconstructive Surgery at the University of Toronto. His practice focus is in aesthetic blepharoplasty and facial rejuvenation surgery including deep plane facelift, deep neck lift and endoscopic facial surgery. He utilizes both operative and non surgical approaches to attain safe and natural outcomes.",
+      "photo": "/images/speakers/derek-ford.jpg",
+      "photoAlt": "Dr. Derek Ford",
+      "photoSource": "Speaker submission",
+      "group": "faculty",
+      "order": 9,
+      "featured": true
+    },
+    {
+      "id": "kristin-leitch",
+      "name": "Kristin Leitch",
+      "credentials": "Founder & Co-Owner, HeLa Medical Aesthetics",
+      "role": "Cosmetic Injector | Laser Technician | Skin Specialist",
+      "bio": "Kristin Leitch founded HeLa Medical Aesthetics in Ontario’s Ottawa Valley in 2018. Her experience in cosmetic injectables, laser treatments and skin care informs her approach to developing personalized treatment plans and helping patients achieve natural-looking results.\n\nAs co-owner, Kristin leads a team committed to evidence-based care, patient safety and a positive patient experience. She believes aesthetic care should help patients make informed decisions and sees ongoing education as essential to improving clinical practice.",
+      "talkTitle": "Combining Energy-Based Treatments for Skin Rejuvenation",
+      "talkDescription": "When a patient presents with skin laxity, uneven tone and changes in texture, how do you decide which concerns to treat together? Kristin Leitch will explore how radiofrequency and fractional laser resurfacing can complement each other in a personalized treatment plan. Using the K-beauty-inspired K-LUXE protocol as a case example, she’ll discuss patient selection, treatment sequencing and how to set realistic expectations for results and downtime.",
+      "photo": "/images/speakers/kristin-leitch.jpg",
+      "photoAlt": "Kristin Leitch",
+      "photoSource": "Speaker submission",
+      "group": "faculty",
+      "order": 10,
+      "featured": true
+    },
+    {
+      "id": "jack-kolenda",
+      "name": "Dr. Jack Kolenda",
+      "bio": "Dr. Jack Kolenda is an Associate Professor at the University of Toronto. As Medical Director of Verso Surgery Centre in Canada, he leads a practice that covers facial rejuvenation and hair and eyebrow restoration. Dr. Kolenda is a respected leader in aesthetic medicine internationally. He serves as Scientific Director of AMWC Southeast Asia and is a sought-after speaker at major congresses. As a medical director for GloMDS, he directs advanced cadaver anatomy courses internationally. His academic research focuses on regenerative treatments for skin and hair, with work published in leading plastic surgery and cosmetic dermatology journals.",
+      "talkTitle": "Inside Out, Outside In: Injectable & Topical Innovations for Skin Quality and K-Glow",
+      "photo": "/images/speakers/jack-kolenda.jpg",
+      "photoAlt": "Dr. Jack Kolenda",
+      "photoSource": "Speaker submission",
+      "group": "faculty",
+      "order": 11,
       "featured": true
     }
   ]

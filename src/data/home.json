@@ -21,9 +21,7 @@
       "Showcase the latest advancements and innovations shaping the future of medical aesthetics.",
       "Provide a platform for industry leaders to introduce new technologies and products launching in 2027",
       "Encourage informed debate and critical evaluation of emerging trends, evolving techniques, and approaches that are challenging conventional thinking in aesthetic medicine."
-    ],
-    "image": "/images/home/nadine-with-dr-yazdani.jpg",
-    "imageAlt": "Nadine Sabino and Dr. Arjang Yazdani beside a Sciton Joule laser system at Yazdani Aesthetics"
+    ]
   },
   "experience": {
     "eyebrow": "The Innovate experience",
@@ -52,22 +50,35 @@
   },
   "comingSoon": {
     "eyebrow": "Program details",
-    "title": "More details coming soon",
-    "intro": "We're finalizing the schedule, faculty, sponsors, and registration details. Please check back\u00a0soon.",
     "items": [
       {
         "title": "Schedule",
-        "description": "Session times and faculty will be posted when the program is confirmed."
+        "description": "Here’s a first look at the draft agenda for INNOVATE 2027, featuring leading experts, emerging technologies and thought-provoking discussions shaping the future of medical aesthetics. Explore what’s in store and register today to be part of what’s next!",
+        "href": "/schedule"
       },
       {
         "title": "Speakers",
-        "description": "Meet confirmed faculty including Dr. Arjang Yazdani, Nadine Sabino, RN, Kimsy Kay, RPN, Ario Khoshbin, Dr. Michael Roskies, Dr. Jamil Ahmad, and Dr. Michelle Khan — with more announcements to come."
+        "description": "Get ready for a dynamic day of bold ideas, expert insights and cutting-edge advancements in medical aesthetics. From regenerative medicine and next-generation injectables to innovative energy-based treatments, advanced surgical techniques and strategies for practice growth, INNOVATE 2027 brings together the minds and technologies shaping the future of our industry.",
+        "href": "/speakers"
       },
       {
         "title": "Sponsors",
-        "description": "Meet confirmed partners including Sciton, Skinbetter Science, SkinCeuticals, and more — with additional announcements to come."
+        "description": "Connect with leading industry partners at the forefront of medical aesthetics. Explore the latest technologies, breakthrough skincare formulations, advanced injectables and innovative solutions shaping the future of aesthetic medicine.",
+        "href": "/sponsors"
       }
     ]
+  },
+  "masterclass": {
+    "eyebrow": "Masterclass",
+    "title": "Sciton STAX™ Masterclass",
+    "body": "Join Dr. Arjang Yazdani and Nadine Sabino, RN, for an exclusive pre-conference masterclass sponsored by Sciton, exploring the art and science of stacking laser treatments. Discover the principles behind Sciton’s STAX™ treatments, which combine complementary technologies in a single session to address multiple skin concerns. From patient selection and treatment sequencing to personalized protocols and clinical insights, this masterclass will explore how to strategically combine technologies to optimize outcomes and elevate your aesthetic practice.",
+    "cta": "View the Masterclass"
+  },
+  "endorsement": {
+    "text": "We are proud to be endorsed by the Canadian Society for Aesthetic Plastic Surgery",
+    "logo": "/images/endorsements/csaps.png",
+    "logoAlt": "Canadian Society for Aesthetic Plastic Surgery",
+    "url": "https://csaps.ca/"
   },
   "agenda": {
     "eyebrow": "2027 Schedule",
